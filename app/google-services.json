@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "348396551233",
+    "firebase_url": "https://examplekotlin-70192-default-rtdb.firebaseio.com",
+    "project_id": "examplekotlin-70192",
+    "storage_bucket": "examplekotlin-70192.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:348396551233:android:715ef508e74eea2679dac0",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7SCpoI7Uaeud-S31QEz-h1ddMp0U1F-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
